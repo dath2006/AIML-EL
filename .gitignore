@@ -1,0 +1,6 @@
+.venv/
+node_modules/
+frontend/dist/
+backend/reviews.sqlite3
+__pycache__/
+.claude/
