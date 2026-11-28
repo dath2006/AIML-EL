@@ -1,0 +1,7 @@
+coord_quality
+piu        688
+village    518
+osm        116
+none         3
+PIUs not geocoded: ['', '-']
+neighbour edges=10402; plazas with >=3 neighbours: 1320 of 1325

@@ -1,0 +1,3810 @@
+{
+", India": [
+22.3511148,
+78.6677428
+],
+"Agra, India": [
+27.1752554,
+78.0098161
+],
+"Ahmedabad, India": [
+23.0215374,
+72.5800568
+],
+"Ahmednagar, India": [
+19.092952,
+74.7493451
+],
+"Ajmer, India": [
+26.4691,
+74.639
+],
+"Aligarh, India": [
+27.8761073,
+78.1358153
+],
+"Ambala, India": [
+30.3843674,
+76.770421
+],
+"Amravati - BZA, India": null,
+"Amravati - NGP, India": null,
+"Amritsar, India": [
+31.6356659,
+74.8787496
+],
+"Anantpur, India": [
+24.5636832,
+81.3248336
+],
+"Aurangabad, India": [
+19.877263,
+75.3390241
+],
+"Ayodhya, India": [
+26.7990707,
+82.2052321
+],
+"Azamgarh, India": [
+26.023639,
+83.0293105
+],
+"Bagalkot, India": [
+16.1793224,
+75.6999315
+],
+"Baghpat, India": [
+29.0374779,
+77.3062737
+],
+"Bahraich, India": [
+27.7343823,
+81.47654
+],
+"Balasore, India": [
+21.5006421,
+86.919884
+],
+"Bangalore, India": [
+12.9767936,
+77.590082
+],
+"Bareilly, India": [
+28.4582345,
+79.4047452
+],
+"Begusarai, India": [
+25.5125411,
+86.0883392
+],
+"Behrampur, India": [
+28.4065273,
+77.1104133
+],
+"Bhagalpur, India": [
+25.2861354,
+87.1304229
+],
+"Bhatinda, India": [
+30.206791,
+74.9463699
+],
+"Bhavnagar, India": [
+21.7718836,
+72.1416449
+],
+"Bhiwani, India": [
+28.7931703,
+76.1391283
+],
+"Bhopal, India": [
+23.2584857,
+77.401989
+],
+"Bhubaneswar, India": [
+20.2602964,
+85.8394521
+],
+"Bikaner, India": [
+28.0159286,
+73.3171367
+],
+"Bilaspur, India": [
+22.1638486,
+82.1365923
+],
+"Bongoigaon, India": null,
+"Chandigarh, India": [
+30.7334421,
+76.7797143
+],
+"Chandikhole, India": [
+20.7263099,
+86.0342477
+],
+"Chandrapur, India": [
+20.0967555,
+79.5045475
+],
+"Chengalpattu, India": [
+12.6840886,
+79.9836371
+],
+"Chennai, India": [
+13.0800915,
+80.2807978
+],
+"Chhapra, India": [
+25.7733443,
+84.7849772
+],
+"Chhatarpur, India": [
+24.7606089,
+79.6781776
+],
+"Chindwara, India": [
+22.1102397,
+78.9543946
+],
+"Chitradurga, India": [
+14.3049174,
+76.5296667
+],
+"Chittoor, India": [
+13.2161224,
+79.0972819
+],
+"Cochin/Kochi, India": [
+9.967874,
+76.2456743
+],
+"Coimbatore, India": [
+11.0018115,
+76.9628425
+],
+"Daltonganj, India": [
+24.0397192,
+84.0658109
+],
+"Dausa, India": [
+26.8048659,
+76.4437457
+],
+"Deoghar, India": [
+24.4898318,
+86.6990182
+],
+"Dhamtari, India": [
+20.5326259,
+81.7155987
+],
+"Dhanbad, India": [
+23.7952809,
+86.4309638
+],
+"Dharwad, India": [
+15.3707296,
+75.1332867
+],
+"Dhenkanal, India": [
+20.8351494,
+85.6022305
+],
+"Dhule, India": [
+21.1305215,
+74.4900614
+],
+"Dindigul, India": [
+10.4257161,
+77.8154728
+],
+"Durgapur, India": [
+23.5350475,
+87.3380425
+],
+"Dwarka, India": [
+22.2424747,
+68.9671448
+],
+"EPE, India": null,
+"Gajwel, India": [
+17.8456745,
+78.6828741
+],
+"Gandhidham, India": [
+23.0718743,
+70.131715
+],
+"Gaya, India": [
+24.7964355,
+85.0079563
+],
+"Ghaziabad, India": [
+28.7749966,
+77.4586967
+],
+"Ghazipur, India": [
+25.6034863,
+83.5075888
+],
+"Godhra, India": [
+22.7785001,
+73.6245157
+],
+"Gorakhpur, India": [
+26.6677977,
+83.3642334
+],
+"Gulbarga, India": [
+17.3310003,
+76.8334228
+],
+"Gumla, India": [
+23.1603759,
+84.4599565
+],
+"Guwahati, India": [
+26.1805978,
+91.753943
+],
+"Gwalior, India": [
+26.2037247,
+78.1573628
+],
+"Haflong, India": [
+25.1825103,
+92.8984045
+],
+"Hamirpur, India": [
+25.75,
+80.0
+],
+"Hanumangarh, India": [
+29.3659533,
+74.298429
+],
+"Harda, India": [
+22.2427973,
+77.1179173
+],
+"Hasan, India": [
+9.5880984,
+77.9519476
+],
+"Hazaribagh, India": [
+24.0866962,
+85.4912231
+],
+"Hisar, India": [
+29.2396596,
+75.8174505
+],
+"Honanvar, India": null,
+"Hospet, India": [
+15.266493,
+76.3872297
+],
+"Hyderabad, India": [
+17.360589,
+78.4740613
+],
+"Indore, India": [
+22.7203616,
+75.8681996
+],
+"Jabalpur, India": [
+23.1701522,
+79.9324505
+],
+"Jaipur, India": [
+26.9154576,
+75.8189817
+],
+"Jaisalmer, India": [
+27.0264162,
+70.777512
+],
+"Jalandhar, India": [
+31.2922312,
+75.5678878
+],
+"Jalgaon, India": [
+20.8428827,
+75.5261246
+],
+"Jalpaiguri, India": [
+26.6262805,
+88.7334485
+],
+"Jammu, India": [
+32.7185614,
+74.8580917
+],
+"Jhansi, India": [
+25.529855,
+78.6527802
+],
+"Jodhpur, India": [
+26.2967719,
+73.0351433
+],
+"Kadapa, India": [
+14.4752936,
+78.8216861
+],
+"Kancheepuram, India": [
+12.8796052,
+79.7042762
+],
+"Kannur, India": [
+11.8763836,
+75.3737973
+],
+"Kanpur, India": [
+26.4609135,
+80.3217588
+],
+"Karaikudi, India": [
+10.0728444,
+78.7795194
+],
+"Kaziranga, India": [
+26.5892533,
+93.4084741
+],
+"Keonjhar, India": [
+21.5,
+85.5
+],
+"Khammam, India": [
+17.2465351,
+80.1500326
+],
+"Khandwa, India": [
+21.9769779,
+76.5675344
+],
+"Kharagpur, India": [
+22.34309,
+87.3012875
+],
+"Kolhapur, India": [
+16.7028412,
+74.2405329
+],
+"Kolkata, India": [
+22.5726459,
+88.3638953
+],
+"Korba, India": [
+22.5198217,
+82.6350029
+],
+"Kota, India": [
+25.1737019,
+75.8574194
+],
+"Kozhikode, India": [
+11.2450558,
+75.7754716
+],
+"Krishnagar, India": [
+22.1894844,
+88.6955123
+],
+"Krishnagiri, India": [
+12.5152075,
+78.0093769
+],
+"Kurnool, India": [
+15.8309251,
+78.0425373
+],
+"Lucknow, India": [
+26.8381,
+80.9346001
+],
+"Ludhiana, India": [
+30.9090157,
+75.851601
+],
+"MH, India": [
+19.5670323,
+76.4164557
+],
+"MP, India": [
+23.8143419,
+77.5340719
+],
+"Madhubani, India": [
+26.3503076,
+86.2296424
+],
+"Madurai, India": [
+9.9261153,
+78.1140983
+],
+"Mahabubnagar, India": [
+16.6965686,
+77.9591146
+],
+"Malda, India": [
+25.0057449,
+88.1398483
+],
+"Mancherial, India": [
+18.9812967,
+79.5198096
+],
+"Mandi, India": [
+31.6516617,
+77.0092542
+],
+"Mangalore, India": [
+12.8698247,
+74.8430125
+],
+"Mathura, India": [
+27.4955539,
+77.6855554
+],
+"Meerut, India": [
+29.0018557,
+77.7679671
+],
+"Moradabad, India": [
+28.8796553,
+78.8095335
+],
+"Motihari, India": [
+26.6506888,
+84.9114654
+],
+"Muzaffarpur, India": [
+26.1482548,
+85.3316097
+],
+"Mysuru, India": [
+12.3041464,
+76.6529521
+],
+"Nagercoil, India": [
+8.1839904,
+77.4315437
+],
+"Nagpur, India": [
+21.1498134,
+79.0820556
+],
+"Najibabad, India": [
+29.6131324,
+78.3430066
+],
+"Nanded, India": [
+19.0942729,
+77.4832628
+],
+"Nashik, India": [
+20.0112475,
+73.7902364
+],
+"Nellore, India": [
+14.4493717,
+79.9873763
+],
+"Nirmal, India": [
+19.091521,
+78.396609
+],
+"Ongole, India": [
+15.5058714,
+80.0499454
+],
+"Palakkad, India": [
+10.7873692,
+76.4742172
+],
+"Palanpur, India": [
+24.1709794,
+72.4366375
+],
+"Pandharpur, India": [
+17.7255921,
+75.3001936
+],
+"Panvel, India": [
+18.9895249,
+73.1221935
+],
+"Patna, India": [
+25.6093239,
+85.1235252
+],
+"Prayagraj, India": [
+25.4381302,
+81.8338005
+],
+"Puducherry, India": [
+10.9156489,
+79.8069488
+],
+"Pune, India": [
+18.5213738,
+73.8545071
+],
+"Purnia, India": [
+25.7758723,
+87.4087667
+],
+"Purulia, India": [
+23.2020967,
+86.3228988
+],
+"RJ, India": [
+26.8105777,
+73.7684549
+],
+"Raebareli, India": [
+26.2086769,
+81.2186298
+],
+"Raipur, India": [
+21.2380912,
+81.6336993
+],
+"Rajahmundry, India": [
+17.0050454,
+81.7804732
+],
+"Rajkot, India": [
+22.3053263,
+70.8028377
+],
+"Ramanathapuram, India": [
+9.5205576,
+78.5184635
+],
+"Ramban, India": [
+33.2116371,
+75.2050989
+],
+"Ranchi, India": [
+23.3700501,
+85.3250387
+],
+"Ratlam, India": [
+23.50222,
+74.9551534
+],
+"Rewa, India": [
+24.7560846,
+81.3810574
+],
+"Rewari, India": [
+28.1956468,
+76.6165179
+],
+"Roorkee, India": [
+29.8693496,
+77.8902124
+],
+"Rudrapur, India": [
+28.9707183,
+79.3972845
+],
+"Sagar, India": [
+23.8083076,
+78.758254
+],
+"Salem, India": [
+11.6469616,
+78.2106958
+],
+"Sambalpur, India": [
+21.5570606,
+84.1528515
+],
+"Sangareddy, India": [
+17.8684342,
+77.8227189
+],
+"Sasaram, India": [
+24.9509656,
+84.0148733
+],
+"Shillong, India": [
+25.5759931,
+91.8827872
+],
+"Shimla, India": [
+31.1040393,
+77.1707923
+],
+"Sohna, India": [
+28.3241636,
+77.0848644
+],
+"Solapur, India": [
+17.8499067,
+75.2763203
+],
+"Sonepat, India": [
+28.9895406,
+77.1510394
+],
+"Srinagar, India": [
+34.0747444,
+74.8204443
+],
+"Surat, India": [
+21.2094892,
+72.8317058
+],
+"Thane, India": [
+19.3653598,
+73.3685437
+],
+"Thanjavur, India": [
+10.659037,
+79.2014278
+],
+"Thiruvanathapuram, India": [
+8.5419679,
+76.9706876
+],
+"Tirupati, India": [
+13.6316368,
+79.4231711
+],
+"Trichy, India": [
+10.8071144,
+78.6880939
+],
+"Tumkur, India": [
+13.3400771,
+77.1006208
+],
+"Tuticorin, India": [
+8.8052602,
+78.1452745
+],
+"Udaipur, India": [
+24.578721,
+73.6862571
+],
+"Udhampur, India": [
+32.9219726,
+75.1331482
+],
+"Ujjain, India": [
+23.1885131,
+75.7716562
+],
+"Varanasi, India": [
+25.3356491,
+83.0076292
+],
+"Vasant Vihar, India": [
+28.557827,
+77.1611168
+],
+"Vasco Da Gam, India": null,
+"Vidisha, India": [
+23.8463004,
+77.8370209
+],
+"Vijayawada, India": [
+16.5115306,
+80.6160469
+],
+"Viluppuram, India": [
+12.1166967,
+79.5989236
+],
+"Vishakhapatnam, India": null,
+"Vizianagaram, India": [
+18.1141255,
+83.4114389
+],
+"Warangal, India": [
+17.9820644,
+79.5970954
+],
+"Amaravati, Andhra Pradesh, India": [
+16.5096679,
+80.5184535
+],
+"Amravati, Maharashtra, India": [
+21.1545412,
+77.6442962
+],
+"Bongaigaon, India": [
+26.4800126,
+90.5580387
+],
+"Honnavar, India": [
+14.3159009,
+74.432402
+],
+"Vasco da Gama, India": [
+15.3984159,
+73.8128829
+],
+"Visakhapatnam, India": [
+17.6935526,
+83.2921297
+],
+"14Ssw|Hanumangarh": null,
+"18Th Mile|Malda": null,
+"3M|Hanumangarh": [
+29.9079618,
+73.6711835
+],
+"6 Ml|Hanumangarh": null,
+"Ait|Jhansi": [
+25.8932799,
+79.2418956
+],
+"Arjunali|Nashik": null,
+"Atraila Shiv Gulam|Varanasi": null,
+"Attibelle|Bangalore": null,
+"Aaini|Lucknow": null,
+"Aaspur|Aligarh": null,
+"Abubshehar|Hisar": null,
+"Abul Khurana|Bhatinda": null,
+"Agnampadi|Vishakhapatnam": null,
+"Agrahara Km 24|Bangalore": [
+13.4955899,
+77.20148
+],
+"Ahmadpur|Lucknow": [
+26.6039232,
+81.6269611
+],
+"Ahmdabad|Ludhiana": null,
+"Ahmedabad Ring Road|Ahmedabad": [
+23.0431466,
+72.6795403
+],
+"Ahmedabad Ring Road 2|Ahmedabad": [
+22.9916028,
+72.4725776
+],
+"Ahmedabad|Ahmedabad": [
+23.0215374,
+72.5800568
+],
+"Ahmednagar Bypass|Ahmednagar": [
+19.0223789,
+74.7178094
+],
+"Aihar|Raebareli": [
+26.714281,
+81.79939
+],
+"Aindhi|Raebareli": [
+26.3558002,
+80.8588761
+],
+"Akbarganj Simra Tikri|Bareilly": null,
+"Akhepura|Jaipur": [
+26.7243386,
+75.3521132
+],
+"Akhtiyari Kotila|Raebareli": null,
+"Akshardham Dme Km 2500|Ghaziabad": null,
+"Akshda|Gorakhpur": null,
+"Akwabad|Kanpur": null,
+"Alagapada|Khammam": null,
+"Alewa|Bhiwani": [
+29.4842025,
+76.4232627
+],
+"Alika|Hisar": [
+29.7357518,
+75.4327749
+],
+"Aliyapur|Kanpur": null,
+"Amakthadu|Anantpur": null,
+"Amdi|Azamgarh": null,
+"Ammapettai|Coimbatore": [
+11.6197947,
+77.7426153
+],
+"Amoli|Dausa": [
+27.0997057,
+77.0852923
+],
+"Amora Moiddinpur Kala|Azamgarh": null,
+"Amrawali Khera|Bhiwani": null,
+"Anand|Ahmedabad": [
+22.4739858,
+72.7361779
+],
+"Anantram|Kanpur": null,
+"Andiyari|Raebareli": null,
+"Anewadi|Pune": null,
+"Anjan Dham|Gumla": null,
+"Ankadhal|Solapur": null,
+"Annampalli|Rajahmundry": [
+16.6740894,
+82.1389389
+],
+"Antraliya Ch 109 670|Ujjain": [
+23.4549208,
+75.559085
+],
+"Anupalle|Chittoor": [
+13.4903102,
+79.2900512
+],
+"Arathala|Chittoor": [
+13.1815706,
+79.1913615
+],
+"Arifke|Ludhiana": null,
+"Arjunalli|Nashik": null,
+"Aroli|Udaipur": [
+24.2981216,
+73.3075679
+],
+"Asada Ki Beri|Jaisalmer": null,
+"Asanpur|Muzaffarpur": null,
+"Ashiv|Nanded": null,
+"Ashta|Nanded": [
+20.0358643,
+77.8099072
+],
+"Asroga|Lucknow": null,
+"Athur|Chengalpattu": [
+13.2501245,
+80.1473299
+],
+"Attigulipura|Mysuru": null,
+"Ayespur|Krishnagar": null,
+"Bagrana|Dausa": null,
+"Bedoli|Dausa": null,
+"Bhagomajra|Chandigarh": null,
+"Birami|Jodhpur": [
+26.1555921,
+73.225615
+],
+"Borkhedi|Nagpur": [
+20.8934465,
+78.6380446
+],
+"Babhaniyawan|Sasaram": null,
+"Babina|Jhansi": [
+25.2393732,
+78.4698691
+],
+"Bachhwan Bachhuan|Jalandhar": null,
+"Badagaom|Ghaziabad": null,
+"Badagaon|Bahraich": null,
+"Badaiyiguda|Dhamtari": null,
+"Badarpur Faridabad|Mathura": [
+28.4932633,
+77.3030303
+],
+"Badauri|Kanpur": null,
+"Badava|Vijayawada": [
+16.8453218,
+80.6318144
+],
+"Badbar|Bhatinda": [
+30.2535879,
+75.6644833
+],
+"Badewadi|Ahmednagar": [
+19.0557597,
+75.3292501
+],
+"Badgaon Interchange|Baghpat": null,
+"Badi Ghati|Ajmer": [
+26.5420242,
+74.5126462
+],
+"Badkapara|Dausa": null,
+"Badkapara Split|Dausa": null,
+"Badopatti|Hisar": null,
+"Bagaliya|Ajmer": [
+27.0532879,
+75.5394924
+],
+"Bagawas|Jaipur": [
+27.1791225,
+75.4542303
+],
+"Bagepalli|Bangalore": [
+13.7836611,
+77.7972379
+],
+"Baggar|Ajmer": [
+25.598032,
+73.9010167
+],
+"Bagwada|Bhopal": [
+22.7717724,
+77.7362816
+],
+"Bahala|Dausa": [
+27.5328958,
+76.7265844
+],
+"Baharagaon|Harda": null,
+"Bahoripar|Jabalpur": [
+22.9302909,
+79.3049392
+],
+"Bahri|Bhiwani": null,
+"Baiji|Bilaspur": null,
+"Bainsi|Bhiwani": null,
+"Baireddipalle|Chittoor": [
+13.0929884,
+78.6118548
+],
+"Baiti Kala|Varanasi": null,
+"Bajheri|Chandigarh": null,
+"Bakhtyarpur|Agra": null,
+"Bakori|Sagar": [
+22.839102,
+79.351314
+],
+"Balachera|Haflong": null,
+"Balana|Jaisalmer": [
+27.2243527,
+71.3802123
+],
+"Balani|Keonjhar": [
+22.1026911,
+85.3329697
+],
+"Balapura|Kota": [
+25.5563028,
+75.6002605
+],
+"Balenahalli|Chitradurga": [
+14.2522788,
+76.5556289
+],
+"Baleni|Baghpat": null,
+"Baletiya|Godhra": null,
+"Balgudar|Bhagalpur": null,
+"Balibhasa|Kharagpur": null,
+"Balicha|Udaipur": [
+24.8825239,
+73.6883926
+],
+"Balleerpur|Lucknow": null,
+"Balluana|Bhatinda": [
+30.1753788,
+74.3129958
+],
+"Baloh Paza|Mandi": null,
+"Bamhori Kumari|Jhansi": null,
+"Bamla|Sonepat": [
+28.8065872,
+76.2452926
+],
+"Banajodi|Keonjhar": null,
+"Banaundi|Chandigarh": null,
+"Bandalo Manguli|Bhubaneswar": null,
+"Bandapalli|Kadapa": [
+14.1299524,
+78.7403154
+],
+"Bandlapalli|Chittoor": [
+14.1299524,
+78.7403154
+],
+"Banglaore Nelamangala|Bangalore": null,
+"Bankapur|Dharwad": [
+14.9217443,
+75.2639298
+],
+"Bann|Udhampur": null,
+"Banpimpri|Ahmednagar": [
+18.839837,
+74.8748443
+],
+"Bansidhar|Daltonganj": null,
+"Banskopa|Durgapur": null,
+"Banthri|Ajmer": null,
+"Bantikheda Interchange|Baghpat": null,
+"Banushi|Rudrapur": null,
+"Bara|Lucknow": [
+26.8696584,
+80.9135101
+],
+"Barai|Malda": null,
+"Barajore|Kanpur": null,
+"Baretha Km 21 120|Morth MP": [
+24.0853378,
+78.0621852
+],
+"Baretha Or Jajau|Gwalior": null,
+"Barhima|Motihari": null,
+"Barkheda Barod Ch 74 684|Ujjain": null,
+"Barkheda|Jaipur": null,
+"Baros|Agra": null,
+"Barsalpur|Bikaner": null,
+"Barsoni|Purnia": null,
+"Bartana|Sonepat": null,
+"Barwaikheda|Harda": null,
+"Basapuram|Kadapa": null,
+"Basheerapur|Kanpur": null,
+"Basinenipalli|Ongole": [
+14.9719079,
+79.2085877
+],
+"Bass|Bhiwani": [
+29.1061695,
+76.2218547
+],
+"Bassi|Udaipur": [
+24.2430222,
+73.3660882
+],
+"Baswant|Nashik": [
+20.163372,
+73.9850591
+],
+"Bathalapalli|Anantpur": null,
+"Bautha|Bareilly": null,
+"Bawada|Pandharpur": [
+17.9659218,
+74.9960493
+],
+"Bawani Khera|Bhiwani": [
+28.9579801,
+76.0369011
+],
+"Beel Akbarpur|EPE": [
+28.5224058,
+77.5916649
+],
+"Beer Mandi|Kota": [
+24.6431361,
+76.0211956
+],
+"Behram|Jalandhar": [
+31.2057695,
+75.8926126
+],
+"Bela|Rewa": [
+24.4882451,
+81.1794028
+],
+"Belasar|Pune": null,
+"Belekeri|Honanvar": [
+14.7067862,
+74.2696028
+],
+"Belgada|Gorakhpur": null,
+"Beliyad|Durgapur": null,
+"Belkuri|Purulia": [
+23.365916,
+86.283086
+],
+"Bellur|Hasan": null,
+"Belon|Moradabad": null,
+"Bhadarabad|Roorkee": null,
+"Bhadbhid|Bhavnagar": null,
+"Bhadera|Morth RJ": null,
+"Bhadesar|Purnia": null,
+"Bhagada Narayanpur|Chandikhole": null,
+"Bhagalpur|Bhagalpur": [
+25.2861354,
+87.1304229
+],
+"Bhagan|Sonepat": null,
+"Bhagat Talai|Udaipur": null,
+"Bhagemari|Nagpur": null,
+"Bhagupur|Amritsar": [
+31.2475898,
+74.8365068
+],
+"Bhaguwala|Najibabad": [
+29.7035259,
+78.2560652
+],
+"Bhagwada|Surat": null,
+"Bhagwanpur|Roorkee": [
+30.5777894,
+76.9019687
+],
+"Bhalgam|Palanpur": [
+23.7780579,
+72.0441587
+],
+"Bhalkhi|Bhiwani": [
+28.1967812,
+76.2047974
+],
+"Bhamayiya|Godhra": null,
+"Bhamb Raja|Nanded": null,
+"Bhandaraj|Dausa": null,
+"Bhanera|Meerut": [
+29.6814536,
+77.4449014
+],
+"Bharatkhund|Raebareli": null,
+"Bharatkund|Raebareli": [
+26.6357947,
+82.1267065
+],
+"Bharudi|Rajkot": null,
+"Bhat Village|Ahmedabad": null,
+"Bhatia|Surat": [
+21.1838548,
+72.8349369
+],
+"Bhatwada|Godhra": null,
+"Bhavaninagar|Pune": null,
+"Bhavdeen|Hisar": null,
+"Bhiknoor|Nirmal": [
+18.1678992,
+78.0435026
+],
+"Bhiladi|Palanpur": [
+24.1802399,
+72.0010847
+],
+"Bhirandiyara|Gandhidham": [
+23.662941,
+69.7057842
+],
+"Bhitahatoll|Gorakhpur": null,
+"Bhojpur Dme Km 4570|Ghaziabad": null,
+"Bhojpuri|Bilaspur": null,
+"Bhordu|Palanpur": null,
+"Bhramanapalli|Nellore": null,
+"Bhuni|Baghpat": [
+29.133364,
+77.5686916
+],
+"Bideibadkudar|Keonjhar": null,
+"Biharibigha|Patna": null,
+"Bijapur|Bagalkot": [
+16.8269911,
+75.7175387
+],
+"Bijora|Nanded": [
+19.7251453,
+77.7266514
+],
+"Bijwasan|Dwarka": null,
+"Binaswas|Jodhpur": null,
+"Biratiya|Jodhpur": null,
+"Bisalwas|Bhiwani": null,
+"Bishunpurwa|Motihari": [
+27.1077034,
+84.4970626
+],
+"Bogalur|Ramanathapuram": [
+9.4124369,
+78.7127621
+],
+"Bolangir|Sambalpur": [
+20.7502257,
+83.2499464
+],
+"Bollapalli|Ongole": [
+16.1912515,
+79.6864148
+],
+"Bonli|Dausa": [
+26.8761817,
+76.9439506
+],
+"Boothakudi|Trichy": [
+10.6481662,
+78.5702276
+],
+"Bor Charnan|Jaisalmer": null,
+"Borgaon|Kolhapur": [
+16.6014579,
+74.5097272
+],
+"Boriach|Surat": null,
+"Borvihir|Dhule": [
+20.7841228,
+74.8430512
+],
+"Brahamarakotlu|Mangalore": null,
+"Brijghat|Moradabad": null,
+"Brindawan|Chhapra": null,
+"Buchawas|Bhiwani": [
+28.2991286,
+76.2175521
+],
+"Buchireddypalem|Nellore": [
+14.7587434,
+79.0756001
+],
+"Budhanam 16|Nellore": null,
+"Bungri|Jodhpur": null,
+"Burakayala Kota|Tirupati": null,
+"Cwg Flyover Dme Km 1500|Ghaziabad": null,
+"Chabri|Bhiwani": null,
+"Chachadgaon|Nashik": null,
+"Chagalmarri|Kadapa": null,
+"Chahar|Ludhiana": [
+30.788152,
+76.7233014
+],
+"Chajjarasi|Ghaziabad": null,
+"Chak Bamniya|Jalandhar": null,
+"Chalageri|Chitradurga": [
+14.5667068,
+75.7196791
+],
+"Chalakwadi|Pune": [
+19.173007,
+74.0532516
+],
+"Chamari|Jhansi": null,
+"Champa|Nagpur": [
+21.2882272,
+79.2464152
+],
+"Chandermore|Malda": null,
+"Chandi|Sonepat": [
+29.0314588,
+76.5016013
+],
+"Chandimandir|Chandigarh": [
+30.7262897,
+76.8775801
+],
+"Chandithan|Gorakhpur": null,
+"Chandlana|Bhiwani": null,
+"Chandwad|Nashik": [
+20.2781341,
+74.2128638
+],
+"Chapirevula|Kadapa": [
+15.4543667,
+78.4347067
+],
+"Chapra|Ujjain": [
+22.7191933,
+76.3194151
+],
+"Chapraitha|Chhapra": null,
+"Chapwa|Gorakhpur": null,
+"Charoti|Thane": [
+19.9116248,
+72.9348214
+],
+"Chatrapatti|Dindigul": [
+10.0477754,
+78.165493
+],
+"Chaudhrivyas|Hisar": null,
+"Chaukadi|Ayodhya": null,
+"Chaukiman|Ludhiana": [
+30.8147264,
+75.5664235
+],
+"Chautala|Hisar": null,
+"Chechat|Kota": [
+24.764992,
+75.8871173
+],
+"Chennasamaduram|Kancheepuram": null,
+"Chhajju Nagar|EPE": [
+28.1069445,
+77.370851
+],
+"Chhapar|Roorkee": [
+29.5719268,
+77.7702856
+],
+"Chhara|Sonepat": [
+28.6967982,
+76.7162111
+],
+"Chhegaon Makhan|Khandwa": [
+21.8366096,
+76.2168252
+],
+"Chhoti Villor|Jaisalmer": null,
+"Chhuhipali|Raipur 1": null,
+"Chiddan|Amritsar": null,
+"Chikhalikala|Chindwara": [
+21.8377835,
+78.4230629
+],
+"Chilakpelam|Vishakhapatnam": null,
+"Chilla Chond|Dausa": null,
+"Chillakallu|Hyderabad": null,
+"Chinaganjam|Ongole": [
+15.6929317,
+80.2398112
+],
+"Chintagudem|Khammam": null,
+"Chintalapudi|Khammam": [
+17.0687339,
+80.9848668
+],
+"Chinthalapalem|Tirupati": [
+13.8039414,
+79.5873999
+],
+"Chinthapally|Warangal": [
+17.4578406,
+79.9763596
+],
+"Chitlapalli|Hyderabad": null,
+"Chitora|Sagar": [
+24.0771469,
+77.8370618
+],
+"Chittampatti|Trichy": [
+10.1491079,
+78.9178956
+],
+"Chittimitti Chinthala|Kadapa": null,
+"Chohilanwali|Hanumangarh": [
+29.3825412,
+74.2763021
+],
+"Chokkenahalli|Tumkur": [
+13.2930039,
+77.1601152
+],
+"Cholasamundram|Anantpur": null,
+"Chollang|Jalandhar": null,
+"Choratha|Bhopal": null,
+"Choryasi|Surat": null,
+"Chota Mawana|Meerut": null,
+"Chotiya|Korba": null,
+"Chottian User|Chandigarh": null,
+"Chounda Morena Flyover|Gwalior": null,
+"Choundha|Gwalior": null,
+"Chowlagere|Hasan": null,
+"D C Palli|Nellore": null,
+"Deoriya|Rudrapur": null,
+"Dme Km 5200|Ghaziabad": [
+28.7040467,
+77.5214946
+],
+"Dve Bhuteda|Ratlam": null,
+"Dabhedi|Baghpat": null,
+"Dabwali|Hisar": [
+30.1766786,
+74.9343561
+],
+"Dadal|Jodhpur": null,
+"Dadal G|Jodhpur": null,
+"Dadri|Bhiwani": [
+28.6020969,
+76.1909292
+],
+"Daffi|Sasaram": null,
+"Dagrai|Gwalior": null,
+"Dahalapara|Bongoigaon": null,
+"Dahar|Sonepat": null,
+"Dahegamtoll|Godhra": null,
+"Dakan Kotra|Udaipur": [
+24.5003242,
+73.7262386
+],
+"Dakhina Shekpur|Lucknow": null,
+"Dakuamunda|Sambalpur": null,
+"Dalavadatoll|Ratlam": null,
+"Dalsagar|Patna": null,
+"Danamaiahgaaripalli|Chittoor": null,
+"Dangiyawas|Jodhpur": [
+26.264555,
+73.281598
+],
+"Dankuni|Kolkata": [
+22.6820899,
+88.2907444
+],
+"Darapur|Ludhiana": [
+30.8422413,
+74.9619595
+],
+"Dari|Rajkot": [
+21.3268106,
+71.0277424
+],
+"Darjing|Keonjhar": [
+21.9323475,
+84.8884863
+],
+"Daroada|Nagpur": null,
+"Darwha|Chandrapur": null,
+"Dasana|EPE": null,
+"Dasarkhed|Jalgaon": [
+20.9701439,
+76.181804
+],
+"Dasna Dme Km 2760|Ghaziabad": null,
+"Dattigaon|Indore": null,
+"Daulatpura|Kota": [
+25.6246621,
+76.6197241
+],
+"Daulatpura|Jaipur": [
+26.769637,
+75.6427789
+],
+"Davaluru|Vijayawada": null,
+"Debra|Kolkata": [
+22.4392393,
+87.5915109
+],
+"Dehri|Meerut": [
+29.000296,
+78.5549926
+],
+"Dehuroad Nh48|Morth MH": null,
+"Deingpasoh|Shillong": null,
+"Deogarh|Jodhpur": [
+25.5295393,
+73.9089328
+],
+"Derhi|Azamgarh": null,
+"Deshnok|Hanumangarh": null,
+"Devanahalli|Bangalore": [
+13.2483502,
+77.7134377
+],
+"Devarapalle|Khammam": [
+16.9776427,
+80.7278179
+],
+"Devgaon|Chhatarpur": [
+23.9105717,
+80.2507799
+],
+"Devghat|Chandrapur": null,
+"Devikulam|Cochin/Kochi": [
+10.0656229,
+77.107671
+],
+"Devkuli|Gaya": null,
+"Dhadhar|Jaipur": null,
+"Dhamnodtoll|Ratlam": null,
+"Dhaneshwar|Udaipur": null,
+"Dhank|Raipur 1": null,
+"Dharampur Danta|Rajkot": null,
+"Dharer Azizpur|Chandigarh": null,
+"Dhareri Jattan|Chandigarh": [
+30.3948103,
+76.4996052
+],
+"Dharmaram|Gajwel": [
+17.9584619,
+79.6546532
+],
+"Dhoki|Ahmednagar": null,
+"Dhulepura|Udaipur": null,
+"Dhumiyani|Rajkot": null,
+"Dhumka Tondgaon|Amravati - NGP": null,
+"Didarganj|Patna": null,
+"Dighal|Sonepat": [
+28.7659022,
+76.6322363
+],
+"Dilawarpur|Nirmal": [
+19.0919065,
+78.2275616
+],
+"Dodaka Entry Vme|Godhra": null,
+"Dodakatoll|Godhra": null,
+"Dodka31|Godhra": null,
+"Dolhu Nallah|Mandi": null,
+"Doli|Jodhpur": [
+26.1736955,
+72.8861332
+],
+"Dondpur|Jammu": null,
+"Dongrale|Nashik": [
+20.7850717,
+74.5724496
+],
+"Doongri|Jaisalmer": null,
+"Duhai|EPE": [
+28.7297868,
+77.4771357
+],
+"Dukkavanipalem|Vishakhapatnam": [
+17.8853355,
+83.3517569
+],
+"Dularpur|Bahraich": null,
+"Dumbarwadi|Ahmednagar": [
+19.2452214,
+74.0090943
+],
+"Dumpalagattu Paatimeeda Palli|Kadapa": null,
+"Dundahera Dme Km 1990|Ghaziabad": null,
+"Dungarpur|Dausa": null,
+"Durg Bypass|Raipur 2": [
+21.2055906,
+81.2212824
+],
+"Durgamvaripalli|Tirupati": null,
+"Electronic City Phase 1|Bangalore": [
+12.8496783,
+77.6649749
+],
+"Epe Rasoolpur|Ghaziabad": null,
+"Edalhatu|Ranchi": null,
+"Eethakota At Km 946 300|Rajahmundry": null,
+"Elliyarpathy|Tuticorin": null,
+"Elurpatti|Trichy": [
+11.022371,
+78.285041
+],
+"Ena|Surat": [
+21.1004395,
+73.0375366
+],
+"Ena Vme|Surat": null,
+"Enamkariyandal|Viluppuram": null,
+"Etaura Bujurg|Raebareli": null,
+"Etturvattam|Madurai": [
+9.3936188,
+77.9116333
+],
+"Fajalpurtoll|Godhra": null,
+"Faridpur|Bareilly": [
+28.2083265,
+79.5375964
+],
+"Fatehpur Rampur|EPE": [
+29.553511,
+77.3948206
+],
+"Fatehpur|Kota": [
+25.8959984,
+76.7201331
+],
+"Fekari|Jalgaon": [
+21.0413606,
+75.836136
+],
+"Ferozeshah|Ludhiana": null,
+"Fulara|Chindwara": [
+22.0378824,
+79.4289645
+],
+"Fulval|Nanded": null,
+"Gabhana Somna|Aligarh": [
+28.0571104,
+77.9395632
+],
+"Gella Ki Nangal|Dausa": null,
+"Ghulal|Chandigarh": [
+30.8432407,
+76.1278213
+],
+"Gmr Dapar|Chandigarh": null,
+"Gabbur|Bangalore": null,
+"Gadanki|Tirupati": [
+13.4586622,
+79.173038
+],
+"Gadha|Harda": null,
+"Gadoi|Rajkot": null,
+"Gadpuri|Mathura": null,
+"Gadra|Jaisalmer": null,
+"Gajangarh|Morth RJ": null,
+"Galia|Bongoigaon": null,
+"Gamjal|Nirmal": null,
+"Gananguru|Mysuru": [
+12.4701501,
+76.7542353
+],
+"Gandaboyanapalle|Tirupati": [
+13.6457317,
+78.7389293
+],
+"Gandeva|Surat": [
+20.865059,
+73.079887
+],
+"Ganebail|Dharwad": null,
+"Ganeshpur|Roorkee": [
+30.7552879,
+78.4754707
+],
+"Ganga Ep Ramp|Prayagraj": null,
+"Gangajali|Bikaner": null,
+"Gangarampalayam|Puducherry": null,
+"Gantyada|Vizianagaram": [
+18.1419646,
+83.2975486
+],
+"Gardiya|Jaisalmer": null,
+"Garhdevi|Daltonganj": null,
+"Garothtoll|Ratlam": null,
+"Gavarayyapeta|Rajahmundry": [
+17.4610794,
+82.1110645
+],
+"Gazole|Malda": [
+25.2148326,
+88.2239784
+],
+"Gegal|Ajmer": [
+26.5551729,
+74.7659325
+],
+"Ghagga|Bhiwani": null,
+"Ghaggar|Ambala": [
+30.6108795,
+76.849494
+],
+"Ghamroj Sohna Road|Rewari": [
+28.327211,
+77.0794175
+],
+"Ghanghri|Dhanbad": [
+24.3739939,
+85.5816498
+],
+"Gharaunda|Ambala": [
+29.5394114,
+76.9388937
+],
+"Gharonda|Ambala": null,
+"Ghata Samsabad|Sohna": null,
+"Ghatta|Hamirpur": null,
+"Ghazipur Dme Km 7500|Ghaziabad": null,
+"Ghogarkuthi|Jalpaiguri": null,
+"Ghoti|Nashik": [
+19.7167761,
+73.6244742
+],
+"Goa|Bangalore": [
+13.1024448,
+77.595649
+],
+"Gogelao|Bikaner": [
+27.2382998,
+73.6529016
+],
+"Gogunda|Udaipur": [
+24.757712,
+73.5293497
+],
+"Gollaprolu|Rajahmundry": [
+17.1560346,
+82.286621
+],
+"Gomangalamputhur|Dindigul": null,
+"Gondkhairi|Amravati - NGP": null,
+"Gopalpur|Varanasi": [
+26.2055164,
+82.2352354
+],
+"Gopalpura|Kota": [
+24.2785654,
+75.5149697
+],
+"Goragaon|Gwalior": null,
+"Gorribanda|Vishakhapatnam": null,
+"Gorsar|Rajkot": [
+21.3330631,
+69.9004146
+],
+"Goshtani Gate Of Navy|Vishakhapatnam": null,
+"Govindpur Murlitol|Muzaffarpur": null,
+"Govindpur|Sambalpur": [
+22.0889504,
+84.3868229
+],
+"Gowraram|Khammam": [
+18.2085872,
+80.091083
+],
+"Guabari|Jalpaiguri": null,
+"Gudimalla|Khandwa": null,
+"Gudipada Or Gangapada|Behrampur": null,
+"Guduru|Warangal": [
+17.2310074,
+80.4767399
+],
+"Guilalu|Chitradurga": [
+14.0537627,
+76.5605809
+],
+"Gulalpurva|Bahraich": null,
+"Gulhaura|Gorakhpur": null,
+"Gulzarpura Tharua|Bhiwani": null,
+"Gumanpura|Kota": [
+25.5181222,
+76.3740778
+],
+"Gummadidala|Gajwel": [
+17.682291,
+78.3672225
+],
+"Gurapali|Behrampur": null,
+"Gurau Formerly Semra Atikabad|Agra": null,
+"Gurthari|Bhatinda": [
+30.1167345,
+75.5468245
+],
+"Gurvaigudem|Khammam": [
+17.3014287,
+80.9920972
+],
+"H Pudhupatti|Salem": [
+12.3960162,
+78.4590468
+],
+"Handiya Sujala|Prayagraj": null,
+"Hazaribagh Ranchi Expressway Pundag|Ranchi": null,
+"Hejamadi|Mangalore": null,
+"Hadwa|Gorakhpur": null,
+"Haidatpur|Amravati - NGP": [
+21.2354324,
+77.7090517
+],
+"Haladgaon|Chandrapur": [
+20.6781613,
+78.9107179
+],
+"Halaharvi|Anantpur": null,
+"Halligudi|Dharwad": [
+15.4018272,
+75.8330966
+],
+"Hariabara|Purnia": null,
+"Hariharnath|Daltonganj": null,
+"Harimma|Jaipur": null,
+"Harro Near Ganne|Prayagraj": null,
+"Harsa Mansar|Jalandhar": null,
+"Harshili|Bhopal": null,
+"Harwal|Gulbarga": [
+17.3381274,
+76.8290412
+],
+"Hasanabad|Kurnool": null,
+"Hasanpur|Keonjhar": null,
+"Hassangarh|Sonepat": [
+28.837099,
+76.8459138
+],
+"Hathitala|Jaisalmer": null,
+"Hatibari|Sambalpur": [
+22.3901188,
+84.8865455
+],
+"Hativale|Kolhapur": null,
+"Hatnoor|Aurangabad": [
+20.1630878,
+75.1380484
+],
+"Hattargi|Dharwad": [
+16.1284051,
+74.5164237
+],
+"Hauj|Varanasi": null,
+"Hebbalu|Chitradurga": [
+14.3786516,
+76.0973177
+],
+"Hedaginabele Km 14|Bangalore": [
+13.0414782,
+77.9174389
+],
+"Heeran Khedi|Morth MP": null,
+"Hilalpur|Sohna": null,
+"Hindore|Morth RJ": null,
+"Hingonia|Jaipur": [
+27.0460815,
+75.4246652
+],
+"Hirapur|Chandrapur": [
+20.1150088,
+79.8316383
+],
+"Hirebgewadi|Dharwad": null,
+"Hirehalli|Chitradurga": [
+14.5256081,
+76.6633322
+],
+"Hitnal|Hospet": [
+15.3285893,
+76.3087301
+],
+"Hitouta|Bareilly": null,
+"Hiwargaon Pavasa|Pune": null,
+"Holegadde|Honanvar": null,
+"Holgegadde|Honanvar": null,
+"Hoskote|Bangalore": [
+13.073014,
+77.7921381
+],
+"Hulikunte|Bangalore": [
+13.5325903,
+77.2601097
+],
+"Humanyupur|Sonepat": null,
+"Husludanga|Jalpaiguri": null,
+"Husnapur|Chandrapur": null,
+"Idtl A|Indore": null,
+"Idtl B|Indore": null,
+"Igi|Dwarka": null,
+"Ivrcl Chengapally Tollways Limited Kaniyur|Coimbatore": null,
+"Ivrcl Ramp|Indore": null,
+"Ichgaon|Solapur": [
+17.6021918,
+75.6034156
+],
+"Ilavankulam|Madurai": null,
+"Inagaluru|Anantpur": null,
+"Indalwai|Nirmal": [
+18.5398468,
+78.2246619
+],
+"Indirapuram Dme Km 9500|Ghaziabad": null,
+"Indranagar|Jodhpur": null,
+"Issapur Kheri|Sonepat": null,
+"Itapa|Dhenkanal": null,
+"Itaunja|Lucknow": [
+27.0777934,
+80.8929942
+],
+"Itora Buzurg|Raebareli": null,
+"Jatl Dhilwan|Amritsar": null,
+"Jatl Nijjerpura|Amritsar": null,
+"Jagaheri|Baghpat": null,
+"Jagtapur Patti|Najibabad": null,
+"Jagtara|Dhamtari": null,
+"Jaitpur Ro Bhopal|Chindwara": null,
+"Jaitpur Ro Jaipur|Hanumangarh": null,
+"Jajirakallu|Hospet": null,
+"Jajoosan|Jodhpur": null,
+"Jaladhulagori|Kolkata": null,
+"Jalalpur Interchange|Baghpat": null,
+"Jalalpurgodhaneshvar|Ahmedabad": null,
+"Jaloli|Chandigarh": null,
+"Jamli Pllaza|Indore": null,
+"Jamni|Bhiwani": null,
+"Jamninh152D|Bhiwani": null,
+"Jamnipali|Korba": null,
+"Jamudihi|Keonjhar": null,
+"Janasanpur|Keonjhar": null,
+"Jasnathnagar|Jodhpur": [
+26.7161546,
+72.8378588
+],
+"Jassi Baghwali|Bhatinda": [
+30.0524935,
+74.8131064
+],
+"Jassi Baghwali V|Bhatinda": [
+30.0524935,
+74.8131064
+],
+"Jaswantpura|Ajmer": [
+26.456639,
+74.4400755
+],
+"Jat Gangaicha|Sonepat": null,
+"Jat Guwana|Bhiwani": null,
+"Jathon|Jodhpur": null,
+"Jawahar Nagar|Warangal": [
+18.2151556,
+80.0246394
+],
+"Jawrtoll|Agra": null,
+"Jeerangachh|Purnia": null,
+"Jellipalli|Anantpur": null,
+"Jhalmala|Korba": null,
+"Jharoti|Sonepat": null,
+"Jharpokharia|Chandikhole": null,
+"Jhinjholi|Sonepat": null,
+"Jhiriya|Morth MP": [
+23.7120901,
+78.3694851
+],
+"Jindapur|Gaya": null,
+"Jindpur|Raebareli": null,
+"Jiwana|Baghpat": [
+29.1643413,
+77.2891187
+],
+"Jodi Dharmapuram|Anantpur": null,
+"Jogewal|Hisar": null,
+"Jogipur|Bhopal": null,
+"Jognihai|Morth MP": null,
+"Johariya Sheikh|Vidisha": null,
+"Jojro Ka Kheda|Udaipur": null,
+"Jonnada|Vishakhapatnam": [
+18.0265966,
+83.4061689
+],
+"Jorwara|Raebareli": [
+25.2467108,
+81.2702894
+],
+"Joya|Moradabad": [
+28.8384993,
+78.4744713
+],
+"Jungawani|Chindwara": [
+22.3935251,
+79.1528344
+],
+"K N Huindy|Mysuru": null,
+"Khemana|Palanpur": [
+24.1759872,
+71.974912
+],
+"Kokhraj Sirohi|Prayagraj": null,
+"Kokpara|Ranchi": null,
+"Kuri Khurd|Dausa": null,
+"Kachnaria|Bhopal": [
+23.2336088,
+76.96065
+],
+"Kachwar|Mahabubnagar": [
+16.5342072,
+77.5590793
+],
+"Kadabhalli Kirasave|Hasan": null,
+"Kadaligarh|Sambalpur": [
+20.9542647,
+84.3113083
+],
+"Kadarampalli|Anantpur": null,
+"Kadhavani|Krishnagiri": null,
+"Kadisahena|Kota": null,
+"Kadthal|Hyderabad": [
+16.9847566,
+78.4997445
+],
+"Kaichachkoot|Srinagar": [
+33.8771058,
+75.0745343
+],
+"Kair Fakir Ki Dhani|Jaisalmer": null,
+"Kaithi|Ghazipur": [
+25.1086597,
+83.6665931
+],
+"Kakan|Purnia": [
+26.1541945,
+87.5675601
+],
+"Kala Tibba|Bhatinda": [
+30.8901789,
+74.5064276
+],
+"Kalajhar|Chandigarh": [
+30.268679,
+76.1519004
+],
+"Kalaparru|Vijayawada": [
+16.6712247,
+81.0120815
+],
+"Kalapathar|Durgapur": null,
+"Kalghatgi|Bangalore": null,
+"Kalinger|Sohna": null,
+"Kallakudi|Viluppuram": null,
+"Kamkole|Gulbarga": [
+17.6444533,
+77.8084961
+],
+"Kamptee Kanhan Bypass Check|Nagpur": null,
+"Kananakatte|Chitradurga": [
+14.5542799,
+76.430229
+],
+"Kandra|Keonjhar": null,
+"Kaniminike|Mysuru": [
+12.8647242,
+77.4310631
+],
+"Kannegala|Mysuru": [
+11.992164,
+76.9820879
+],
+"Kannole|Gulbarga": null,
+"Kantaghar|Keonjhar": null,
+"Kappalur|Madurai": [
+9.8437882,
+78.0137849
+],
+"Karadiya|Kota": [
+24.3094885,
+75.5185981
+],
+"Karagadahalli|Krishnagiri": null,
+"Karahewala|Ludhiana": null,
+"Karanja Bahiram|Amravati - NGP": [
+21.3710656,
+77.6309964
+],
+"Karanja|Amravati - NGP": [
+20.4820707,
+77.489234
+],
+"Karapadu|Behrampur": null,
+"Karaunda Interchange|Baghpat": null,
+"Karel|Udaipur": [
+24.2080444,
+73.3480369
+],
+"Karigawan|Gaya": [
+24.6772836,
+85.507367
+],
+"Kariyamanglam|Viluppuram": null,
+"Karjeevanhally|Chitradurga": null,
+"Karman|Mathura": [
+27.8605619,
+77.4094679
+],
+"Karodi|Aurangabad": [
+19.8851237,
+75.2150416
+],
+"Karrapur|Sagar": [
+23.9389957,
+78.8701426
+],
+"Karwar|Bangalore": null,
+"Kasaba|Bagalkot": [
+16.254828,
+75.3539586
+],
+"Kasepalli|Anantpur": null,
+"Kashi Dme Km 5823|Ghaziabad": null,
+"Katha|Baghpat": [
+28.5933219,
+77.3970331
+],
+"Katha Virtual|Baghpat": null,
+"Kathpur|Ahmedabad": null,
+"Kathuwas|Rewari": [
+28.1360695,
+76.3466119
+],
+"Katiryara|Sasaram": null,
+"Katoghan|Kanpur": [
+25.7307833,
+81.1624121
+],
+"Kaza Mangalgiri|Amravati - BZA": null,
+"Keesara 65 Old 9|Vijayawada": null,
+"Keezhkuppam|Salem": [
+12.3029067,
+78.3191125
+],
+"Kelapur|Chandrapur": [
+20.0211172,
+78.5335782
+],
+"Kelwad|Chindwara": [
+21.4610417,
+78.8773643
+],
+"Kesla|Bilaspur": [
+21.7879733,
+82.1802818
+],
+"Khachrol|Udaipur": null,
+"Khadaka|Nagpur": [
+21.0826782,
+78.1513095
+],
+"Khadda|Rewa": [
+23.967321,
+81.4709528
+],
+"Khadernagar|Gulbarga": null,
+"Khaikhat|Purnia": null,
+"Khairabad|Lucknow": [
+27.5301434,
+80.7524095
+],
+"Khairamunda|Dhenkanal": null,
+"Khalghat|Indore": [
+22.1714167,
+75.4594939
+],
+"Khalilpur|Sohna": [
+28.2753229,
+76.6783583
+],
+"Khamara|Dhenkanal": null,
+"Khambara|Nagpur": null,
+"Khandi Obri|Udaipur": null,
+"Khaniwade|Thane": null,
+"Khanna|Kanpur": [
+25.5656914,
+80.0634887
+],
+"Khanori|Jodhpur": null,
+"Khara|Morth RJ": [
+27.622626,
+74.2675352
+],
+"Kharak Pandwa|Bhiwani": [
+29.6853035,
+76.2765031
+],
+"Kharbi|Chandrapur": [
+20.6082027,
+79.8228192
+],
+"Kharik|Begusarai": [
+25.3845689,
+87.0059065
+],
+"Kharkhara|Bhiwani": [
+28.0421941,
+75.7655597
+],
+"Kharpada|Panvel": [
+18.8706618,
+73.1617864
+],
+"Kharsodkhurd|Ujjain": [
+23.1233195,
+75.4576623
+],
+"Khatkar|Hisar": null,
+"Khawasa|Chindwara": [
+21.7066014,
+79.443629
+],
+"Khed Shivapur|Pune": [
+18.3391133,
+73.8392736
+],
+"Kheda|Ahmedabad": [
+22.8532503,
+72.9953586
+],
+"Khedakhajuria Ch 40 500|Ujjain": null,
+"Khedi|Ajmer": [
+25.8794288,
+74.507668
+],
+"Kheerwa|Bikaner": [
+27.2914773,
+72.3239421
+],
+"Kherari|Bhiwani": null,
+"Kheri Sharaf Ali|Bhiwani": null,
+"Kherki Daula|Dwarka": null,
+"Kherwasani|Rewa": null,
+"Khireitangiri|Keonjhar": [
+21.716193,
+85.7052563
+],
+"Khiriya|Bhopal": [
+23.6606063,
+78.199003
+],
+"Khudiyala|Jodhpur": [
+26.5223273,
+72.6868558
+],
+"Khuian Malkna|Hisar": null,
+"Khuian Sarvar|Bhatinda": null,
+"Khyawadi|Baghpat": null,
+"Kilazafargarh|Bhiwani": null,
+"Kingaon|Nanded": [
+18.719402,
+76.7649293
+],
+"Kini|Kolhapur": [
+16.8689632,
+74.2987293
+],
+"Kiranj|Mathura": null,
+"Kiratpur|Aligarh": [
+28.0000587,
+77.8424384
+],
+"Kishangarh|Jaipur": [
+26.5885585,
+74.861097
+],
+"Kishanpura|Sagar": [
+24.6403693,
+78.82693
+],
+"Kishorepura|Kota": null,
+"Kitlana|Sonepat": [
+28.6622583,
+76.1646263
+],
+"Kobadi|Bhavnagar": [
+21.6385622,
+72.144528
+],
+"Kodikottai|Karaikudi": null,
+"Kognoli|Dharwad": null,
+"Kollapalle|Sangareddy": null,
+"Komalla|Warangal": [
+17.7761388,
+79.3030889
+],
+"Komatipalli|Warangal": [
+18.0242166,
+79.5196986
+],
+"Kondar|Dausa": null,
+"Konetipuram|Hyderabad": null,
+"Korai|Dausa": null,
+"Koralaphad|Hyderabad": null,
+"Kot Karora Kalan|Bhatinda": null,
+"Kota Bypass|Kota": [
+25.1791282,
+75.9281847
+],
+"Kothagudem|Khammam": [
+17.5512916,
+80.6144535
+],
+"Kothapalli|Ongole": [
+16.316062,
+79.9127912
+],
+"Kothattai|Puducherry": [
+10.80255,
+79.20327
+],
+"Kothiya|Deoghar": null,
+"Kotthatai|Puducherry": null,
+"Kovilvenni|Thanjavur": [
+10.7793282,
+79.3604784
+],
+"Koyla|Rudrapur": null,
+"Kozhinjiipatti|Madurai": null,
+"Krishnagiri|Krishnagiri": [
+12.5152075,
+78.0093769
+],
+"Krishnarajapura Km 52|Bangalore": [
+13.1243851,
+77.4003144
+],
+"Krishnavaram|Rajahmundry": [
+17.2163531,
+82.114313
+],
+"Kuchadi|Rajkot": null,
+"Kuchera|Ajmer": [
+26.9861762,
+73.9727321
+],
+"Kudaiya|Bareilly": null,
+"Kukma|Gandhidham": [
+23.2169109,
+69.7784204
+],
+"Kulhariya|Patna": [
+25.575123,
+84.7714486
+],
+"Kulumapalya|Tumkur": null,
+"Kumarajapet|Chittoor": null,
+"Kumbalam|Cochin/Kochi": [
+9.8906366,
+76.3123749
+],
+"Kumbla|Kannur": [
+12.5989856,
+74.9464131
+],
+"Kumhari|Raipur 1": [
+21.2546406,
+81.5218991
+],
+"Kundi|Harda": [
+21.3474137,
+77.271433
+],
+"Kunwarpur|Raebareli": null,
+"Kurana|Meerut": [
+28.027743,
+77.622056
+],
+"Kurankhed|Amravati - NGP": [
+20.7021195,
+77.2554665
+],
+"Kuripuzhu|Thiruvanathapuram": null,
+"Kurungudi|Viluppuram": [
+11.2592352,
+79.5314467
+],
+"Kusgaon Nh48|Morth MH": null,
+"Kusthala|Dausa": null,
+"L T Krishnagiri Thopur Palayam|Salem": null,
+"L T Panipat|Ambala": null,
+"L T Vadodra|Surat": null,
+"L T Vadodra Bharthana|Godhra": null,
+"Ladpalwan|Amritsar": null,
+"Luharli|Aligarh": [
+28.4927939,
+77.6243058
+],
+"Laban|Kota": [
+25.5733068,
+76.2082782
+],
+"Lachiwala|Vasant Vihar": null,
+"Ladowal|Ludhiana": null,
+"Lahpatra|Bilaspur": null,
+"Lakhanpur|Jammu": [
+32.3822,
+75.59418
+],
+"Lakhasar|Morth RJ": null,
+"Lal Ka Khera|Kota": [
+25.4935268,
+75.3101849
+],
+"Lalanagar|Prayagraj": null,
+"Laling|Nashik": [
+20.8167383,
+74.744958
+],
+"Lamber|Ramban": [
+33.1154121,
+74.3644809
+],
+"Lambiya Kalan|Udaipur": null,
+"Landhari|Hisar": [
+29.3008546,
+75.65558
+],
+"Lanela|Jaisalmer": [
+27.0836836,
+70.8184073
+],
+"Lasedi|Jaipur": null,
+"Lathi|Jaisalmer": [
+27.0384212,
+71.5174413
+],
+"Laxamannath|Kharagpur": null,
+"Laxman Nagar|Jodhpur": null,
+"Laxmipuram|Vishakhapatnam": [
+18.2286992,
+83.11797
+],
+"Lebhera|Bareilly": null,
+"Lechchumanapatti|Karaikudi": null,
+"Leelamba|Ajmer": [
+26.0839214,
+74.0057838
+],
+"Lehra Begga|Bhatinda": null,
+"Lembalakudi|Karaikudi": [
+10.2992758,
+78.746717
+],
+"Limdi|Godhra": [
+23.0088063,
+74.156127
+],
+"Limha|Bilaspur": [
+22.5847748,
+81.4253732
+],
+"Linglapura|Tumkur": null,
+"Lodam|Korba": null,
+"Lohari|Chhatarpur": [
+23.9633855,
+78.8664889
+],
+"Lomshinong|Shillong": null,
+"Loni|Baghpat": [
+28.7317295,
+77.2900919
+],
+"Loni Ro Nagpur|Aurangabad": null,
+"Ludana|Sonepat": null,
+"Ludhwai|Dausa": null,
+"Merlapaka|Tirupati": [
+13.7021921,
+79.6140095
+],
+"Mada|Udhampur": [
+33.0503695,
+75.2624704
+],
+"Madai|Chindwara": [
+22.5937455,
+78.1581442
+],
+"Madangundi|Hazaribagh": null,
+"Madanpur|Bilaspur": null,
+"Madanpur|Guwahati": null,
+"Madapam|Vishakhapatnam": [
+18.3746255,
+83.9941465
+],
+"Madina|Hisar": [
+28.9421052,
+76.4348734
+],
+"Madrak|Agra": [
+27.794945,
+78.0895959
+],
+"Madukkarai|Coimbatore": [
+10.9006591,
+76.9424838
+],
+"Mahanadpur|Bareilly": null,
+"Mahant Maniyari|Muzaffarpur": null,
+"Maharajpur|Korba": null,
+"Mahasamudram|Tirupati": [
+13.1864956,
+79.0073044
+],
+"Mahauri|Rewa": null,
+"Mahuvan|Mathura": null,
+"Maigalganj|Bareilly": [
+27.7175858,
+80.3437067
+],
+"Main Village Jakhauli|EPE": null,
+"Maithi|Muzaffarpur": [
+26.125395,
+85.5711338
+],
+"Majhgawan|Rewa": [
+24.2004919,
+81.4073205
+],
+"Makhel|Gandhidham": [
+23.5025595,
+70.9590694
+],
+"Makrauli Kalan|Sonepat": null,
+"Malegaon|Nanded": [
+18.6847789,
+76.9648075
+],
+"Malera|Udaipur": [
+24.716798,
+73.0933499
+],
+"Malhipur|Bhagalpur": null,
+"Maliwadi Bhokarwadi|Aurangabad": null,
+"Malkisar|Hanumangarh": [
+28.6761305,
+73.913269
+],
+"Mallian|Ludhiana": [
+30.7441466,
+75.1921018
+],
+"Malthone|Sagar": [
+24.3087999,
+78.5370215
+],
+"Mamrejpur|Patna": null,
+"Mana|Ujjain": [
+23.9952569,
+76.2403914
+],
+"Managethi|Viluppuram": null,
+"Manaklaw 02|Jodhpur": null,
+"Manambadi|Thanjavur": [
+11.0632882,
+79.4206683
+],
+"Manan|Amritsar": null,
+"Manapuram|Vizianagaram": [
+18.3632931,
+83.3372607
+],
+"Manavasi|Trichy": [
+10.9324897,
+78.2213486
+],
+"Mandal|Surat": [
+21.1832574,
+72.8185906
+],
+"Mandamarri|Mancherial": [
+18.9541568,
+79.4877933
+],
+"Mandana|Kota": [
+24.9425808,
+75.9372425
+],
+"Mandawara|Udaipur": [
+25.4987368,
+73.927077
+],
+"Mandawara Plaza2|Kota": null,
+"Mandawnagar|Ayodhya": null,
+"Manderdisa|Kaziranga": [
+25.7196912,
+93.1275255
+],
+"Mandir Hasaud|Raipur 1": [
+21.2260053,
+81.7737601
+],
+"Mandva|Godhra": [
+23.4833318,
+73.750534
+],
+"Mandwara|Indore": [
+22.0591769,
+75.1313209
+],
+"Mangalgi|Gulbarga": [
+16.74142,
+77.497
+],
+"Mangapatnam|Anantpur": null,
+"Manoharabad|Nirmal": [
+18.7037036,
+78.3049385
+],
+"Manoharpura|Jaipur": [
+26.2000559,
+75.1435876
+],
+"Mansar|Nagpur": [
+21.3967147,
+79.2627148
+],
+"Maranga|Begusarai": null,
+"Maroud|Dhamtari": null,
+"Marri|Chindwara": null,
+"Marripalem|Vishakhapatnam": [
+17.7409149,
+83.2482755
+],
+"Marur|Anantpur": null,
+"Mashora|Dhamtari": null,
+"Masuriha|Morth MP": null,
+"Mathni|Nagpur": [
+21.8701757,
+78.361304
+],
+"Mathur|Chennai": [
+13.1678641,
+80.2436918
+],
+"Maujpur|EPE": [
+28.6920781,
+77.2796973
+],
+"Mavikala|EPE": null,
+"Mayar|Hisar": [
+29.1036438,
+75.8630451
+],
+"Medapi|Amravati - BZA": null,
+"Medininagar|Daltonganj": [
+24.0397192,
+84.0658109
+],
+"Medipally|Warangal": [
+16.9993165,
+78.6459303
+],
+"Medshi Sawarkheda|Amravati - NGP": null,
+"Meghawas|Jodhpur": [
+26.1673788,
+72.4695968
+],
+"Mehra|Gwalior": [
+26.2789518,
+78.766414
+],
+"Mehrauli Dme Km 2350|Ghaziabad": null,
+"Mejia|Durgapur": [
+23.5730629,
+87.1074838
+],
+"Mekalavaripalli|Ongole": null,
+"Mengaon|Indore": [
+21.894585,
+75.5956686
+],
+"Methoon|Kota": [
+24.4046759,
+76.5018796
+],
+"Methwada|Indore": [
+22.6581592,
+75.5560831
+],
+"Mettupatti|Viluppuram": [
+12.8752608,
+78.9957289
+],
+"Mikirati Hawgaon|Kaziranga": null,
+"Milanpur|Nagpur": [
+21.4468076,
+78.2542333
+],
+"Milkmajra|Chandigarh": null,
+"Millampali|Ongole": null,
+"Mirzapur Kyampur|Gorakhpur": null,
+"Mithegaon|Ayodhya": null,
+"Mohammad Ibrahimpur|Moradabad": null,
+"Mohana|Sonepat": [
+29.0343773,
+76.8619851
+],
+"Mohania|Sasaram": [
+25.1676579,
+83.621622
+],
+"Mohna|Bhiwani": null,
+"Mohtara|Jabalpur": null,
+"Mokha|Gandhidham": [
+22.9445423,
+69.8180294
+],
+"Moothli|Jodhpur": null,
+"Mopidevi|Vijayawada": [
+16.064595,
+80.9272822
+],
+"Morani|Jodhpur": null,
+"Mormugao Port|Vasco Da Gam": [
+15.4069843,
+73.802478
+],
+"Morwala|Bhiwani": [
+28.638412,
+76.4022609
+],
+"Moti Naroli|Surat": null,
+"Moura|Mandi": null,
+"Mud Kheda|Gwalior": null,
+"Mudhipar|Bilaspur": null,
+"Mudiveedu|Kadapa": null,
+"Mudiyapara|Raipur 1": null,
+"Mujhera|Meerut": [
+29.3049053,
+77.9318485
+],
+"Mujras|Udaipur": null,
+"Mulawad|Bagalkot": null,
+"Mulbagal|Bangalore": [
+13.1660479,
+78.3927241
+],
+"Mundiyar|Gwalior": [
+25.2453183,
+77.1640546
+],
+"Mundka|Dwarka": null,
+"Mundla Sondhiya Ch 68 220|Ujjain": null,
+"Mungari|Prayagraj": [
+25.3069031,
+81.9378917
+],
+"Mungwari|Chhatarpur": [
+24.6716494,
+79.3267714
+],
+"Munjuluru|Vijayawada": [
+16.3105879,
+81.2152827
+],
+"Munnanur|Hyderabad": [
+16.7434938,
+78.2959253
+],
+"Murma|Ranchi": [
+23.3332198,
+85.2669899
+],
+"Mustapur|Gulbarga": null,
+"Musunur|Ongole": [
+14.8695517,
+79.9850925
+],
+"Muthojipet|Warangal": [
+17.9587559,
+79.9129086
+],
+"Muzaina Hetim|Gorakhpur": null,
+"Nagpur Bypass Check|Nagpur": null,
+"Nadiad|Ahmedabad": [
+22.6895535,
+72.8713603
+],
+"Nagampatti|Viluppuram": null,
+"Nagarhalla|Bagalkot": null,
+"Nageshri|Bhavnagar": [
+20.92249,
+71.3435434
+],
+"Nagla|Rudrapur": [
+29.0952646,
+78.72292
+],
+"Naglikondan|Viluppuram": null,
+"Nagwan|Hazaribagh": [
+24.6222993,
+85.896527
+],
+"Nainsar|Gorakhpur": null,
+"Nalavadi|Dharwad": [
+15.3667577,
+75.3408348
+],
+"Nallur|Chennai": [
+12.5823974,
+80.1206946
+],
+"Nalluru Devanahalli|Bangalore": [
+13.1912308,
+77.7634608
+],
+"Namkhana|Kolkata": [
+21.6602563,
+88.2676659
+],
+"Nandgaon|Amravati - NGP": [
+21.9707935,
+76.6445632
+],
+"Nandini|Solapur": null,
+"Nangli|Bangalore": [
+13.2406596,
+78.5499175
+],
+"Nanguneri|Nagercoil": [
+8.4892568,
+77.6596709
+],
+"Nannur|Kadapa": null,
+"Narasimha Rajapuram|Chittoor": null,
+"Narayanpura|Udaipur": [
+23.7068396,
+73.9513349
+],
+"Narendra|Bangalore": [
+13.1024363,
+77.5948564
+],
+"Narsana|Jaisalmer": null,
+"Narsingharh|Morth RJ": null,
+"Narwana|Hisar": [
+29.5830598,
+76.0754066
+],
+"Nasaratpur|Raebareli": null,
+"Nashik Sinner Tollways Limited|Morth MH": null,
+"Nashirabad|Jalgaon": [
+21.0026188,
+75.6564662
+],
+"Nashri|Udhampur": [
+33.0845708,
+75.2862438
+],
+"Nathakkarai|Viluppuram": null,
+"Nathampatti|Nagercoil": null,
+"Nathavalasa|Vishakhapatnam": [
+18.0628624,
+83.5246275
+],
+"Navasari|Dhanbad": null,
+"Nawabganj|Lucknow": [
+26.9231369,
+81.2082558
+],
+"Nawabganj Prayagraj|Prayagraj": null,
+"Nayagaon|Aurangabad": null,
+"Nayakheda Ch 95 058|Ujjain": null,
+"Nayapuratoll|Ratlam": null,
+"Nazirakhat|Guwahati": null,
+"Neelambur|Chennai": null,
+"Neemthurtoll|Ratlam": null,
+"Negadiya|Udaipur": [
+24.3701628,
+74.5391464
+],
+"Nekawala|Jaipur": [
+27.2420582,
+76.070044
+],
+"Nelamangala|Hasan": null,
+"Nellore 16|Nellore": [
+14.4493717,
+79.9873763
+],
+"Netra|Jodhpur": [
+26.5747491,
+73.1527447
+],
+"Newada|Kanpur": [
+27.1878491,
+79.9352883
+],
+"Newli|Vidisha": [
+24.0633346,
+77.0501232
+],
+"Nimbaheda|Morth RJ": null,
+"Nimbali|Morth RJ": null,
+"Nimbasar|Jaisalmer": null,
+"Nimbayani|Jaisalmer": null,
+"Nimbhi|Amravati - NGP": [
+21.252537,
+77.9562988
+],
+"Nimbi Jodha|Jaipur": null,
+"Nimgaon Khalu|Ahmednagar": [
+18.4860088,
+74.574851
+],
+"Nipaniya|Ujjain": [
+23.0236788,
+76.0554129
+],
+"Niyamatpur Ekrotiya Plaz|Moradabad": null,
+"Noida Dme Km 1400|Ghaziabad": [
+28.6320553,
+77.3336215
+],
+"Nokhra|Bikaner": [
+27.6354783,
+72.6463926
+],
+"Norangdesar|Hanumangarh": null,
+"Nunmath|Sambalpur": null,
+"Nuruddinpur|Raebareli": null,
+"Ochadi|Morth RJ": null,
+"Odaki Pipkhar|Rewa": null,
+"Okhamadi|Rajkot": null,
+"Olavanna|Kozhikode": [
+11.2265459,
+75.834555
+],
+"Omalur|Salem": [
+11.7428538,
+78.0472667
+],
+"Osargaon|Kolhapur": [
+16.1912978,
+73.7005913
+],
+"Panikoili|Balasore": [
+20.9266303,
+86.2476035
+],
+"Pabanawa|Bhiwani": null,
+"Pachira|Korba": null,
+"Pachwara|Chhatarpur": [
+25.1263408,
+79.3766171
+],
+"Padalshingi|Aurangabad": null,
+"Padla Hadliya|Udaipur": null,
+"Padmanavapur|Chandikhole": null,
+"Pagara|Bhopal": [
+23.7822228,
+76.9592929
+],
+"Pahammawlein|Shillong": null,
+"Painampalli|Khammam": [
+17.0578886,
+80.0315999
+],
+"Paind|Chandigarh": [
+29.8976569,
+76.0913085
+],
+"Paithna|Patna": [
+25.2958926,
+85.5149851
+],
+"Palaya Gandharvakottai|Karaikudi": [
+10.5979045,
+79.0228707
+],
+"Palempalli|Kadapa": null,
+"Palhan|Rewa": [
+24.7547559,
+81.4029149
+],
+"Paliyekkara|Palakkad": null,
+"Palkhanda|Ujjain": [
+23.0373822,
+75.9562482
+],
+"Pallai|Kota": [
+25.8791344,
+75.9467308
+],
+"Pallikonda|Krishnagiri": [
+12.905489,
+78.940936
+],
+"Palsit|Durgapur": [
+23.1963766,
+88.0031395
+],
+"Paluvai|Ongole": null,
+"Pampampallam|Palakkad": [
+10.8062613,
+76.8032736
+],
+"Panchu|Jodhpur": null,
+"Panchvati Colony Vishakapatnam Port Connectivity|Vishakhapatnam": null,
+"Pandane|Nashik": [
+20.3624714,
+73.8525737
+],
+"Pandillapalli|Amravati - BZA": [
+17.1468801,
+80.1760121
+],
+"Pandutala|Jabalpur": [
+22.3769968,
+80.8197559
+],
+"Panihar|Gwalior": [
+26.0933525,
+78.0291437
+],
+"Panikauri|Jalpaiguri": null,
+"Paniyankara|Palakkad": null,
+"Pantangi|Hyderabad": null,
+"Panthawada|Palanpur": [
+24.496328,
+72.3061121
+],
+"Para|Gwalior": [
+26.6539661,
+78.7450546
+],
+"Para|Ajmer": [
+25.8048754,
+74.3348693
+],
+"Paraghat|Bilaspur": null,
+"Pardi Makta|Nanded": [
+19.3262325,
+77.3841468
+],
+"Parei|Motihari": null,
+"Parewar|Jaisalmer": [
+27.2656812,
+70.7423083
+],
+"Pargaon|Aurangabad": [
+19.1104203,
+75.7423639
+],
+"Parsoni Khem|Muzaffarpur": null,
+"Partapur Dme Km 5900|Ghaziabad": null,
+"Parwa|Bikaner": [
+27.7040126,
+73.3744558
+],
+"Paschim Madati|Jalpaiguri": null,
+"Pasyih|Shillong": null,
+"Pata|Ranchi": [
+22.9308084,
+86.0634613
+],
+"Patanswangi|Nagpur": null,
+"Patariya Goyal|Bhopal": [
+23.1250356,
+76.6913443
+],
+"Patas|Pune": [
+18.4289923,
+74.4656354
+],
+"Patau|Jodhpur": [
+25.9569943,
+72.3907496
+],
+"Patgaon|Bongoigaon": [
+26.5676868,
+90.2176147
+],
+"Patharahata|Rewa": null,
+"Pathoroundi|Rewa": null,
+"Pathrala Entry|Bhatinda": null,
+"Patnipratapur|Baghpat": null,
+"Patrachauli|Ranchi": null,
+"Patroda|Bikaner": null,
+"Pattarai|Chennai-2": [
+12.3942158,
+80.0920881
+],
+"Pawangaonfee|Nagpur": null,
+"Pedagaruvu|Vizianagaram": [
+18.3781822,
+83.0589847
+],
+"Peddakonduru|Ongole": null,
+"Peelak|Ghaziabad": null,
+"Penur|Pandharpur": [
+17.7708587,
+75.5085826
+],
+"Peont|Bhiwani": null,
+"Phaguwala|Ludhiana": [
+30.25625,
+76.0026454
+],
+"Phoop Barahi Km 105 300|Morth MP": null,
+"Phulwadi|Solapur": null,
+"Phulwaria|Motihari": [
+26.4467141,
+84.2223757
+],
+"Pidhi|Raebareli": [
+26.2858315,
+81.4101639
+],
+"Pimparkhed User|Nashik": null,
+"Pimparwadi|Nashik": null,
+"Pinan|Sohna": null,
+"Pipalaz|Ajmer": null,
+"Pipalwas|Udaipur": null,
+"Pipili|Bhubaneswar": [
+20.0889542,
+85.8235903
+],
+"Pippalwada|Nirmal": null,
+"Pithadiya|Rajkot": [
+21.5855887,
+70.9411063
+],
+"Pithai|Ahmedabad": null,
+"Pokhraira|Chhapra": null,
+"Pollachi Cochin|Chennai": null,
+"Pollachi Salem|Chennai": null,
+"Pondavakkam|Chittoor": [
+13.3113277,
+79.8938506
+],
+"Pondicherry Tindivanam P|Puducherry": null,
+"Pongalur|Coimbatore": [
+10.9711196,
+77.3769726
+],
+"Ponguturu|Khammam": null,
+"Ponnalagaram|Salem": null,
+"Ponnambalapatti|Trichy": null,
+"Poonarimangalam|Cochin/Kochi": null,
+"Pottipadu|Vijayawada": [
+16.4016555,
+80.8450627
+],
+"Pratappur|Varanasi": [
+25.2154926,
+83.2953183
+],
+"Pudapada Nildungri|Sambalpur": null,
+"Pudur|Madurai": [
+10.0302039,
+78.303844
+],
+"Pudurpandiyapuram|Tuticorin": null,
+"Pullur|Mahabubnagar": [
+15.8756533,
+77.9976081
+],
+"Pupunki|Dhanbad": null,
+"Puraini|Najibabad": [
+29.3892896,
+78.4463543
+],
+"Purankhedi|Gwalior": null,
+"Pusla|Amravati - NGP": [
+21.5044126,
+78.3575375
+],
+"Puthi|Sonepat": [
+29.079876,
+76.267485
+],
+"Putru|Ranchi": null,
+"R Kothapalli Palza|Kurnool": null,
+"Rabawata|Dausa": null,
+"Raha|Guwahati": [
+26.2006913,
+92.5145923
+],
+"Rahua|Madhubani": [
+25.4544586,
+86.4262442
+],
+"Raibha|Agra": [
+27.18132,
+77.8204429
+],
+"Raikal|Hyderabad": null,
+"Raipur|Jodhpur": [
+26.0419413,
+74.0197009
+],
+"Raisinghnagar|Bikaner": null,
+"Rajadhok|Dausa": [
+26.8589417,
+76.1040877
+],
+"Rajatadripura|Tumkur": [
+13.3287102,
+76.6855966
+],
+"Rajchandrapur|Kolkata": [
+22.6529137,
+88.3213135
+],
+"Raje T 2|Muzaffarpur": null,
+"Rajora Khurd|Dausa": null,
+"Raksha|Gwalior": [
+26.2089384,
+78.1839161
+],
+"Ramagopalapuram|Rajahmundry": [
+17.6903442,
+81.0223234
+],
+"Ramanathapuram|Chittoor": [
+12.9476497,
+78.5917143
+],
+"Ramdevara|Jaisalmer": null,
+"Ramgarh|Jaisalmer": [
+27.3729109,
+70.4966738
+],
+"Ramnagar|Gwalior": [
+25.5289957,
+78.1365838
+],
+"Ramnagar Gansiyari|Prayagraj": null,
+"Rampei|Dhenkanal": null,
+"Rampur|Bagalkot": [
+17.0386187,
+75.1870179
+],
+"Rampura|Kharagpur": null,
+"Rangalibazna|Jalpaiguri": [
+26.685248,
+89.193464
+],
+"Rangamati|Kaziranga": null,
+"Rangamatia|Sambalpur": null,
+"Ranjani|Aurangabad": [
+19.1883496,
+75.7628345
+],
+"Rapur|Tirupati": [
+14.2006961,
+79.5336017
+],
+"Rasampalayam|Salem": [
+11.279755,
+77.6632707
+],
+"Rashidpura|Morth RJ": null,
+"Rasoiya Dhamna|Hazaribagh": null,
+"Rasoolpur|Baghpat": [
+28.6240913,
+77.3741114
+],
+"Rasoolpur Sikrod Dme Km 3134|Ghaziabad": null,
+"Ratanpur|Aurangabad": null,
+"Rathara|Bhopal": null,
+"Ratirampura|Gwalior": [
+26.6310648,
+78.1426525
+],
+"Raviguntapalli|Ongole": null,
+"Reddypalem|Vijayawada": [
+16.3982437,
+80.6445622
+],
+"Rohad|Sonepat": [
+28.7450303,
+76.8066321
+],
+"Rohisa|Bhavnagar": null,
+"Rojwas|Ujjain": [
+23.3322954,
+76.1854918
+],
+"Roll|Anantpur": [
+25.4395737,
+81.8601102
+],
+"Rolmamda|Nirmal": [
+19.2773728,
+78.4193269
+],
+"Ronahi|Ayodhya": null,
+"Routara|Purnia": null,
+"Rudrapur|Amravati - NGP": null,
+"Rudravaram|Kurnool": [
+15.7574432,
+78.0886046
+],
+"Runni Shaidpur|Muzaffarpur": null,
+"Rupakheda|Udaipur": null,
+"S V Puram|Chennai-2": [
+13.5322934,
+79.5208566
+],
+"Sahijana|Lucknow": null,
+"Sahson|Prayagraj": [
+25.4884278,
+81.9838067
+],
+"Sergarh|Chandikhole": [
+21.4360649,
+86.8435953
+],
+"Sonway|Indore": [
+22.6459058,
+76.0141862
+],
+"Soraon|Prayagraj": [
+25.6189044,
+81.7910413
+],
+"Sundar Pura|Dausa": null,
+"Surapattu|Chennai-2": null,
+"Sabli|Bareilly": null,
+"Saidpur Patedha|Muzaffarpur": null,
+"Saini Majra|Ambala": [
+30.2876706,
+76.6602051
+],
+"Sakapur|Mahabubnagar": null,
+"Salaipudur|Nagercoil": [
+8.5245004,
+77.8519464
+],
+"Salasar|Bikaner": [
+28.0390881,
+74.0021896
+],
+"Salava Jharoda|Nanded": null,
+"Salemgarh|Gorakhpur": null,
+"Sali Bamandanga|Krishnagar": null,
+"Saliwada|Jabalpur": [
+22.5238583,
+80.1867758
+],
+"Samakhiali|Gandhidham": [
+23.3030966,
+70.5069387
+],
+"Samayapuram|Trichy": [
+10.9203885,
+78.7410027
+],
+"Sambalpur Baragarh Tollways|Sambalpur": null,
+"Sambhu|Ambala": null,
+"Sameerapalem|Ongole": [
+15.1633953,
+79.7939517
+],
+"Samiyalatoll|Godhra": null,
+"Sangana|Jodhpur": [
+25.3694081,
+72.1114254
+],
+"Sangariya|Hanumangarh": [
+29.7914438,
+74.4643995
+],
+"Sangariya V|Bhatinda": [
+29.7914438,
+74.4643995
+],
+"Sanpatoll|Godhra": null,
+"Sanwara|Shimla": null,
+"Sarai Kale Khan Dme Km 0000|Ghaziabad": null,
+"Sarai Sunderpur|Bareilly": null,
+"Sarandi|Mancherial": [
+19.46421,
+79.2970312
+],
+"Sarasdol|Jabalpur": [
+22.7001022,
+79.936288
+],
+"Sardewadi|Pune": null,
+"Sarsawa|Roorkee": [
+30.0177033,
+77.4041868
+],
+"Sasaram|Sasaram": [
+24.9509656,
+84.0148733
+],
+"Sasthan|Mangalore": [
+13.4701877,
+74.7127206
+],
+"Satbhaiya|Jalpaiguri": null,
+"Sathyagala|Mysuru": null,
+"Saukala|Aurangabad (Bihar)": null,
+"Sawaleshwar|Solapur": [
+17.7524929,
+75.7592672
+],
+"Sayyad Mazra|Roorkee": null,
+"Seetharampuram|Rajahmundry": [
+17.7906159,
+80.8808896
+],
+"Sehatganj|Bhopal": null,
+"Seliyamedu|Puducherry": null,
+"Selu Amba|Nanded": null,
+"Selu|Nagpur": [
+20.4719686,
+78.9372396
+],
+"Semalkhedi|Ujjain": [
+24.1466459,
+76.6878426
+],
+"Semli Kakad Ch 112 500|Ujjain": null,
+"Semra|Gorakhpur": [
+26.7773028,
+83.2064388
+],
+"Semri|Jhansi": [
+25.1942909,
+78.1022723
+],
+"Sendurwafa|Nagpur": [
+21.0828784,
+80.0145569
+],
+"Sengurichi|Trichy": null,
+"Seora|Bikaner": null,
+"Shadol Dhuwar|Rewa": null,
+"Shahabpur|Lucknow": null,
+"Shahapur|Hospet": null,
+"Shahjahanpur|Jaipur": null,
+"Shahpur Kalyanpur|Vasant Vihar": null,
+"Shahpur|Begusarai": [
+25.3697344,
+85.3751652
+],
+"Shahpura|Jabalpur": [
+23.6869255,
+80.428404
+],
+"Shantigrama|Hasan": null,
+"Shedung Nh48|Morth MH": null,
+"Sheetal|Sohna": [
+28.5833982,
+77.1728395
+],
+"Shekhpura|Bhatinda": [
+29.9967935,
+75.1596164
+],
+"Shembal|Chandrapur": null,
+"Shenbagampettai|Karaikudi": null,
+"Shergarh|Hisar": [
+29.777344,
+76.4204338
+],
+"Sherpur Chamraha|Gorakhpur": null,
+"Sheshagirihalli|Mysuru": [
+12.8430892,
+77.4229732
+],
+"Shibpur|Malda": [
+24.0775301,
+87.6985064
+],
+"Shilphata Nh48|Morth MH": null,
+"Shirpur|Dhule": [
+21.7487985,
+75.2667033
+],
+"Shirur|Honanvar": [
+15.2318031,
+75.270283
+],
+"Shringveerpur|Prayagraj": null,
+"Shrishikalan|Raebareli": null,
+"Sidhpura|Morth RJ": null,
+"Sikandra|Dausa": [
+26.9472867,
+76.57777
+],
+"Similiya|Kota": null,
+"Singarajupally|Khammam-2": [
+17.593738,
+79.269355
+],
+"Singarenipalli|Khammam-2": null,
+"Sinhaniya|Jaisalmer": null,
+"Sirmandi|Jodhpur": null,
+"Sirohi Bahali|Rewari": null,
+"Sisiya|Bahraich": null,
+"Sitarampura|Jaipur": [
+26.3379992,
+75.6637001
+],
+"Sivaya|Meerut": null,
+"Sobhasar|Jaipur": null,
+"Somanahalli|Mysuru": [
+12.7744351,
+77.5050345
+],
+"Sonapetya|Kolkata": null,
+"Sonari|Nanded": [
+19.3595144,
+77.796067
+],
+"Songir|Dhule": [
+21.3198184,
+74.179279
+],
+"Sonho|Chhapra": null,
+"Sonkacch|Bhopal": null,
+"Sonvarsha|Rewa": [
+24.557317,
+80.8607292
+],
+"Sonwa|Jaipur": [
+26.0949831,
+75.7839918
+],
+"Sosokhurd|Dhanbad": null,
+"Sriperumbadur|Kancheepuram": null,
+"Srinagar|Mathura": null,
+"Srirampur|Chandikhole": null,
+"Sub Gavhan Kh|Jalgaon": [
+20.8626666,
+74.9774569
+],
+"Sukhuapada|Chandikhole": null,
+"Sulkhapara|Jalpaiguri": null,
+"Sullurpet 16 Old 5|Nellore": null,
+"Sulung|Kaziranga": null,
+"Sundarpara|Bhavnagar": null,
+"Sundrapalya|Bangalore": [
+13.0218287,
+78.4173201
+],
+"Surajbari|Gandhidham": [
+23.2252812,
+70.6982982
+],
+"Surathkal|Mangalore": [
+12.9902433,
+74.8053518
+],
+"Surjapur|Jalpaiguri": [
+25.9356338,
+87.8532672
+],
+"Talapady|Mangalore": [
+12.7673913,
+74.8697907
+],
+"Tasawade|Kolhapur": null,
+"Thirpali Badi|Jaipur": null,
+"Tp21 Deora|Jodhpur": [
+25.7336383,
+72.5149906
+],
+"Tp23 Mokhupura|Jodhpur": null,
+"Tp24 Nana Masera|Palanpur": null,
+"Tp25 Budhanpur|Palanpur": null,
+"Tp26 Tharad|Palanpur": [
+24.3897272,
+71.6292685
+],
+"Tp27 Jorawargadh|Palanpur": null,
+"Tp28 Varonosari|Palanpur": null,
+"Tp29 Bakutra|Palanpur": null,
+"Taddanpally|Gajwel": null,
+"Takoli|Mandi": [
+31.7953469,
+77.1882359
+],
+"Talen Mirzapur|Bhopal": null,
+"Talmod|Solapur": null,
+"Tamalwadi|Solapur": [
+17.8411576,
+75.9623694
+],
+"Tamdoli|Ajmer": null,
+"Tamsabad|Baghpat": null,
+"Tand Balidih|Dhanbad": null,
+"Tangatur|Ongole": null,
+"Tankala|Jodhpur": null,
+"Tarana|Rajkot": [
+22.7261125,
+70.4818741
+],
+"Tarapoungi|Raipur 1": null,
+"Tarihal|Bangalore": null,
+"Taroda Kasba|Amravati - NGP": null,
+"Tarwa Deva|Aligarh": null,
+"Tatiawas|Jaipur": null,
+"Tatiri Interchange|Baghpat": null,
+"Teliparatoll|Bongoigaon": null,
+"Tendua|Gorakhpur": null,
+"Tetla|Purulia": [
+23.2704345,
+85.7823175
+],
+"Thakurtola|Raipur 2": null,
+"Thana Village|Ambala": [
+30.9993153,
+77.1412539
+],
+"Thandikhui|Jammu": null,
+"Theldarupalli|Khammam": [
+17.2258957,
+80.0835246
+],
+"Thenepalli|Tirupati": null,
+"Thennamadevi|Viluppuram": null,
+"Thikariya|Jaipur": [
+26.8480425,
+75.6193685
+],
+"Thimmalapura|Chitradurga": null,
+"Thiriya Khetal|Moradabad": null,
+"Thirumandurai|Trichy": [
+11.0355167,
+79.4825796
+],
+"Thiruparaithurai|Trichy": null,
+"Thirupathisaram|Nagercoil": [
+8.2063385,
+77.4594477
+],
+"Thiruvallam|Thiruvanathapuram": [
+8.441148,
+76.9561921
+],
+"Thiruvangad|Kozhikode": [
+11.7455809,
+75.5034673
+],
+"Thuvakudi|Trichy": [
+10.7471515,
+78.821414
+],
+"Tidagundi|Solapur": [
+16.996831,
+75.7562389
+],
+"Tidiayasar|Morth RJ": null,
+"Tikatala|Behrampur": null,
+"Timarwanitoll|Ratlam": null,
+"Tirupachethi|Ramanathapuram": null,
+"Titarpani|Sagar": [
+23.2328848,
+79.0490976
+],
+"Titoli|Dausa": [
+26.7682385,
+76.3578558
+],
+"Toda|Gaya": null,
+"Trichy Cochin|Chennai": null,
+"Trichy Salem|Chennai": null,
+"Tulheda Ch 27 335|Ujjain": null,
+"Tundla|Agra": [
+27.2132859,
+78.2371117
+],
+"Tuptakli|Amravati - NGP": null,
+"Turup|Ranchi": null,
+"Umri|Aurangabad": [
+19.8499685,
+74.4124365
+],
+"Undvariya|Palanpur": null,
+"Uthman|Jodhpur": null,
+"Uchharangdesar|Hanumangarh": null,
+"Udairamsar|Morth RJ": null,
+"Ujara|Chhatarpur": [
+25.120029,
+79.7343196
+],
+"Ujroo|Ramban": [
+33.5730413,
+75.1781337
+],
+"Umapur|Prayagraj": null,
+"Umred|Chandrapur": [
+20.8485151,
+79.2304704
+],
+"Undewadi|Pandharpur": null,
+"Undri|Amravati - NGP": null,
+"Unguturu|Rajahmundry": [
+16.8243689,
+81.4226956
+],
+"Upparpatti|Dindigul": [
+9.9540398,
+77.4192741
+],
+"Upputuru|Ongole": [
+15.9428589,
+80.2858083
+],
+"Usma|Amritsar": null,
+"Vagaikulam|Tuticorin": [
+8.454091,
+77.6511486
+],
+"Vaddupalli|Anantpur": null,
+"Vadodara|Ahmedabad": [
+22.2973142,
+73.1942567
+],
+"Vaghasiya|Gandhidham": null,
+"Vaidyakinhi|Aurangabad": null,
+"Vaiguntham|Salem": null,
+"Valinda|Ahmedabad": [
+22.364453,
+72.2219769
+],
+"Vallam|Viluppuram": [
+12.6808494,
+79.9964547
+],
+"Valsang|Solapur": [
+17.5807188,
+76.0846848
+],
+"Valvanthankottai|Thanjavur": null,
+"Vanagaram|Chennai-2": [
+13.0605498,
+80.1525817
+],
+"Vanagiri|Hospet": null,
+"Vanana|Rajkot": null,
+"Vaniyambadi|Krishnagiri": [
+12.6787174,
+78.6199879
+],
+"Vantada|Ahmedabad": null,
+"Varahi|Palanpur": [
+23.7912418,
+71.4436557
+],
+"Varshamedi|Gandhidham": null,
+"Varwade|Solapur": null,
+"Vasad|Ahmedabad": [
+22.4516351,
+73.0671647
+],
+"Vavadi|Ahmedabad": [
+22.7889172,
+73.5422444
+],
+"Vedurupavuluru|Vijayawada": [
+16.5575974,
+80.727067
+],
+"Veeravalli|Rajahmundry": [
+16.6113655,
+80.9154691
+],
+"Veeracholapuram|Viluppuram": [
+11.1837725,
+79.4601957
+],
+"Veerakaverirajapuram|Chittoor": null,
+"Veeranjaneyapuram|Ongole": null,
+"Vejalka|Ahmedabad": [
+22.418284,
+71.7202645
+],
+"Velampatti|Coimbatore": [
+10.5981873,
+77.5353388
+],
+"Velanchettiyur|Dindigul": [
+10.7053073,
+77.9337446
+],
+"Vellar|Coimbatore": [
+10.6892145,
+76.4013197
+],
+"Velva|Bhavnagar": null,
+"Vembukudi|Thanjavur": [
+11.1603804,
+79.441413
+],
+"Vempadu|Rajahmundry": [
+17.3865391,
+82.6628508
+],
+"Vemsoor|Khammam": [
+17.1282763,
+80.7901855
+],
+"Venkatapalem|Amravati - BZA": [
+16.5136697,
+80.5517149
+],
+"Vennathur|Karaikudi": [
+9.5266698,
+78.8950292
+],
+"Vettichira|Cochin/Kochi": [
+10.9289758,
+76.0236991
+],
+"Vighakhet|Jhansi": null,
+"Vijayamangalam|Salem": [
+11.1962849,
+77.5217144
+],
+"Vikkravandi|Viluppuram": null,
+"Vishankheda|Bhopal": null,
+"Wadgaon|Chandrapur": [
+20.8575486,
+78.6773014
+],
+"Waryam Nangal|Amritsar": [
+31.7356993,
+75.0462529
+],
+"Wyra|Khammam": [
+17.1936232,
+80.3594327
+],
+"Yedashi|Solapur": null,
+"Yeddore|Mysuru": null,
+"Yerkaram|Khammam-2": null,
+"Yerraboinapalli|Khammam": [
+17.1339828,
+80.5224859
+],
+"Yevlewadi|Kolhapur": [
+17.1185211,
+74.2197919
+],
+"Yogini Mata|Deoghar": null,
+"Zalimpura|Kota": [
+24.2205005,
+76.8216634
+],
+"Zidda|Bhatinda": null,
+"Beharmpur|Chandigarh": null,
+"Brahmanapatti|Madurai": null,
+"Klepkm17|Lucknow": null,
+"Klepkm24|Lucknow": null,
+"Klepkm27|Lucknow": null,
+"Klepkm65|Lucknow": null,
+"Klepkm73|Lucknow": null,
+"Yerradoddi|Anantpur": null
+}
